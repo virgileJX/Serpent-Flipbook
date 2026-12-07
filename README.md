@@ -1,6 +1,7 @@
 # Serpent 宫格序列帧播放器 · V 0.1.2
 
 在 Serpent 中双击一张 PNG 宫格贴图，就可以在中央看动画，在右侧详情栏调整播放参数。本文对应已集成播放器的 Windows 正式版 Serpent 0.3.11。
+<img width="1280" height="826" alt="QQ20261207-184517" src="https://github.com/user-attachments/assets/5af96415-b9bc-418e-8656-c490e7e334ea" />
 
 ## 第一次播放
 
